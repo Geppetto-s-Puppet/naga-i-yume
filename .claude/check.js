@@ -3,7 +3,7 @@
 // git HEAD との比較で「情報が落ちていないか」を見る。閾値は CLAUDE.md と対応。
 const fs = require('fs'), path = require('path'), cp = require('child_process');
 const ROOT = path.join(__dirname, '..');
-const files = fs.readdirSync(ROOT).filter(f => f.endsWith('.md') && !f.startsWith('初めて'));
+const files = fs.readdirSync(ROOT).filter(f => f.endsWith('.md') && !f.includes('感想'));
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const headRead = f => { try { return cp.execSync('git show HEAD:"' + f + '"', { cwd: ROOT, encoding: 'utf8' }); } catch { return null; } };
 

@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1500">
+  <style>
+    text{font-family:"Yu Gothic","Meiryo","Hiragino Sans",sans-serif}
+    .nm{font-size:28px;font-weight:bold;fill:#3a2a16}
+    .md{font-size:21px;font-weight:bold;fill:#3a2a16}
+    .sm{font-size:17px;fill:#5a4a32}
+    .tiny{font-size:14px;fill:#5a4a32}
+    .lt{fill:#efe6cf}
+    .sheet{fill:#efe6cf;stroke:#8a7552;stroke-width:2}
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="2400" height="1500"/></clipPath>
+    <pattern id="g" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#3a3946" stroke-width="1"/>
+    </pattern>
+    <pattern id="turf" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#a9ad9b"/><path d="M3 12l2-5 2 5M10 6l2-4 2 4" stroke="#8f9482" stroke-width="1.2" fill="none"/>
+    </pattern>
+    <pattern id="brut" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#b35f3a"/><rect x="3" y="3" width="10" height="12" fill="#9a9a96"/><rect x="14" y="10" width="6" height="9" fill="#878783"/>
+    </pattern>
+    <pattern id="sand" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#e2c88f"/><circle cx="5" cy="6" r="1.2" fill="#c9ab6c"/><circle cx="14" cy="15" r="1.2" fill="#c9ab6c"/>
+    </pattern>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#a88a6a" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="check" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#d9493f"/><rect width="8" height="8" fill="#f2d7d0"/><rect x="8" y="8" width="8" height="8" fill="#f2d7d0"/>
+    </pattern>
+    <pattern id="waves" width="40" height="16" patternUnits="userSpaceOnUse">
+      <rect width="40" height="16" fill="#3f6d8c"/><path d="M0 9q10-7 20 0t20 0" fill="none" stroke="#6e9bb8" stroke-width="2"/>
+    </pattern>
+    <pattern id="runway" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(17)">
+      <rect width="120" height="120" fill="#cfc9b8"/>
+      <rect x="0" y="30" width="120" height="22" fill="#5d5b56"/><line x1="0" y1="41" x2="120" y2="41" stroke="#efe6cf" stroke-width="2" stroke-dasharray="10 8"/>
+      <rect x="70" y="0" width="20" height="120" fill="#4f4d49"/><line x1="80" y1="0" x2="80" y2="120" stroke="#efe6cf" stroke-width="2" stroke-dasharray="10 8"/>
+    </pattern>
+    <pattern id="jgym" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0H20M0 0V20" stroke="#8a5a3a" stroke-width="2"/>
+    </pattern>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.45"/></filter>
+  </defs>
+
+  <!-- 未作図 -->
+  <rect width="2400" height="1500" fill="#26252e"/>
+  <rect width="2400" height="1500" fill="url(#g)"/>
+
+  <g clip-path="url(#frame)">
+
+  <!-- エンドロールエアライン:スーパーフラットの外側をドーナツ状に取り巻く -->
+  <ellipse cx="520" cy="660" rx="840" ry="720" fill="url(#runway)" filter="url(#sh)"/>
+  <rect x="40" y="1330" width="420" height="66" fill="#efe6cf" opacity="0.92"/>
+  <text x="54" y="1360" class="nm">エンドロールエアライン</text>
+  <text x="54" y="1386" class="tiny">滑走路があべこべに入り組む外輪 / とてつもなく広い</text>
+
+  <!-- スーパーフラット:左と上へ見切れる -->
+  <ellipse cx="520" cy="660" rx="660" ry="540" fill="url(#turf)" filter="url(#sh)"/>
+  <text x="60" y="330" class="nm">スーパーフラット</text>
+  <text x="62" y="358" class="sm">地平線まで一色の草原 / とてつもなく広い</text>
+  <!-- 南の線路ゾーン:浅い水が一面に張り、水底に一本だけレール。そのままファイナルカントリーへ -->
+  <ellipse cx="560" cy="1065" rx="300" ry="62" fill="#6f9fc0" opacity="0.85"/>
+  <path d="M330 1050C470 1080 600 1090 690 1130C730 1200 720 1300 700 1420" fill="none" stroke="#2b2b2b" stroke-width="5"/>
+  <path d="M330 1050C470 1080 600 1090 690 1130C730 1200 720 1300 700 1420" fill="none" stroke="#d8d2bf" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="360" y="1046" class="tiny" style="fill:#14324a;font-weight:bold">線路ゾーン(浅い水・水底に一本のレール)</text>
+  <text x="725" y="1250" class="tiny" style="fill:#efe6cf">無人列車(設計者なし)</text>
+
+  <!-- デゼルタ -->
+  <ellipse cx="560" cy="670" rx="260" ry="215" fill="url(#brut)" stroke="#7a3c22" stroke-width="3"/>
+  <rect x="430" y="452" width="140" height="40" fill="#efe6cf" opacity="0.9"/>
+  <text x="440" y="482" class="nm">デゼルタ</text>
+  <circle cx="575" cy="670" r="24" fill="#111"/>
+  <circle cx="575" cy="670" r="38" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="6 5"/>
+  <rect x="505" y="716" width="142" height="54" fill="#efe6cf" opacity="0.92"/>
+  <text x="576" y="742" text-anchor="middle" style="font-size:22px;font-weight:bold;fill:#111">咽</text>
+  <text x="576" y="762" text-anchor="middle" class="tiny">中心部近く・地下一万キロ</text>
+
+  <!-- 柱と飛行機 -->
+  <g transform="translate(1270,440) rotate(-4)" filter="url(#sh)">
+    <rect x="-130" y="-65" width="260" height="130" class="sheet"/>
+    <g fill="#6c6c6c"><rect x="-86" y="-30" width="12" height="56" transform="rotate(14 -80 0)"/><rect x="-40" y="-38" width="14" height="64" transform="rotate(-10 -33 -5)"/><path d="M16 -10l70 -18 4 10-70 22z"/><rect x="56" y="-6" width="10" height="40" transform="rotate(20 61 14)"/></g>
+    <text x="0" y="52" text-anchor="middle" class="tiny">柱と飛行機が突き刺さった場所</text>
+  </g>
+  <path d="M1150 560L1170 500" stroke="#efe6cf" stroke-width="2" stroke-dasharray="6 8" fill="none"/>
+
+  <!-- ガウロン -->
+  <ellipse cx="1430" cy="880" rx="190" ry="130" fill="url(#sand)" filter="url(#sh)"/>
+  <circle cx="1430" cy="880" r="7" fill="#ff3fb4"/>
+  <circle cx="1430" cy="880" r="16" fill="none" stroke="#ff3fb4" stroke-width="2"/>
+  <text x="1452" y="872" class="md">ガウロン</text>
+  <text x="1452" y="896" class="tiny">冥府領・点ほどの大きさ</text>
+  <text x="1300" y="975" class="tiny">砂漠</text>
+  <path d="M1245 860C1130 830 990 800 830 760" stroke="#efe6cf" stroke-width="2" stroke-dasharray="6 8" fill="none"/>
+  <text x="960" y="770" class="tiny" style="fill:#efe6cf">デゼルタは「ガウロン方面」</text>
+
+  <!-- ソラ帝国:奈落川に架かる橋の国 -->
+  <g transform="translate(1910,1260) rotate(2)" filter="url(#sh)">
+    <rect x="-200" y="-110" width="400" height="220" class="sheet"/>
+    <rect x="-150" y="-30" width="300" height="70" fill="#111"/>
+    <text x="0" y="28" text-anchor="middle" class="tiny" style="fill:#888">奈落川(深度なし)</text>
+    <g fill="#7a7466"><path d="M-195 60l35-110 35 110z"/><path d="M125 60l35-110 35 110z"/><path d="M-110 -30l20-60 20 60z"/><path d="M70 -30l20-60 20 60z"/></g>
+    <path d="M-170 -40Q0 10 170 -40" fill="none" stroke="#3a2a16" stroke-width="5"/>
+    <g stroke="#3a2a16" stroke-width="1.5"><line x1="-120" y1="-30" x2="-120" y2="-16"/><line x1="-60" y1="-20" x2="-60" y2="-6"/><line x1="0" y1="-15" x2="0" y2="0"/><line x1="60" y1="-20" x2="60" y2="-6"/><line x1="120" y1="-30" x2="120" y2="-16"/></g>
+    <text x="0" y="78" text-anchor="middle" class="nm">ソラ帝国</text>
+    <text x="0" y="100" text-anchor="middle" class="tiny">吊り橋マウンテンブリッジの上</text>
+  </g>
+  <path d="M1590 960C1680 1040 1720 1100 1735 1140" stroke="#efe6cf" stroke-width="2" stroke-dasharray="6 8" fill="none"/>
+  <text x="1640" y="1060" class="tiny" style="fill:#efe6cf">距離がある</text>
+
+  <!-- キャンディーロード周辺 -->
+  <g transform="translate(1790,560) rotate(-2)" filter="url(#sh)">
+    <rect x="-180" y="-110" width="360" height="220" class="sheet"/>
+    <rect x="-180" y="-110" width="360" height="220" fill="url(#hatch)" opacity="0.35"/>
+    <path d="M110 -110H180V60C150 50 120 20 110 -20Z" fill="#2f5236"/>
+    <circle cx="0" cy="0" r="6" fill="#e9548e"/>
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#e9548e" stroke-width="2"/>
+    <circle cx="-34" cy="22" r="4" fill="#333"/>
+    <text x="-160" y="-76" class="tiny">経済特区</text>
+    <text x="118" y="-86" class="tiny" style="fill:#efe6cf">樹海</text>
+    <text x="-50" y="44" class="tiny">ヌガー中央駅</text>
+    <text x="0" y="80" text-anchor="middle" class="md" style="font-size:25px">キャンディーロード</text>
+    <text x="0" y="101" text-anchor="middle" class="tiny" style="fill:#c0306e">バチカン級(点) / 拡大図 ATLAS-candyroad.svg</text>
+  </g>
+
+  <!-- スターダストストリート -->
+  <g transform="translate(2120,370) rotate(4)" filter="url(#sh)">
+    <rect x="-150" y="-80" width="300" height="160" class="sheet"/>
+    <rect x="-130" y="-60" width="80" height="70" fill="#2f5fbf"/>
+    <rect x="-40" y="-60" width="80" height="70" fill="url(#check)"/>
+    <rect x="50" y="-60" width="80" height="70" fill="#d8b33a"/>
+    <text x="0" y="40" text-anchor="middle" class="md">スターダストストリート</text>
+    <text x="0" y="64" text-anchor="middle" class="tiny">油彩の空・季節256種・CODE主体</text>
+  </g>
+
+  <!-- フロンティア:右上へ見切れる -->
+  <g fill="none" stroke="#9c6bd1" stroke-width="3">
+    <circle cx="2400" cy="0" r="150"/>
+    <circle cx="2400" cy="0" r="220" stroke-dasharray="10 8" opacity="0.8"/>
+    <circle cx="2400" cy="0" r="280" stroke-dasharray="6 10" opacity="0.5"/>
+  </g>
+  <text x="2140" y="60" class="md" style="fill:#cdb3ef">フロンティア</text>
+  <text x="2140" y="84" class="tiny" style="fill:#cdb3ef">同心円状に拡大中 ↗</text>
+
+  <!-- メジャーヒルズ・海・バミューダホライゾン -->
+  <path d="M2140 1500C2160 1380 2200 1260 2280 1150C2330 1080 2370 1030 2400 1010V1500Z" fill="url(#waves)"/>
+  <path d="M2270 1500C2300 1420 2340 1340 2400 1290V1500Z" fill="#1d2f3d" opacity="0.85"/>
+  <text x="2280" y="1468" class="sm" style="fill:#c9dbe8">バミューダ</text>
+  <text x="2280" y="1490" class="sm" style="fill:#c9dbe8">ホライゾン ↘</text>
+  <circle cx="2225" cy="1135" r="10" fill="#efe6cf" stroke="#3a2a16" stroke-width="2"/>
+  <text x="2100" y="1112" class="sm" style="fill:#efe6cf;font-weight:bold">メジャーヒルズ</text>
+  <text x="2100" y="1176" class="tiny" style="fill:#c9c2b0">高級住宅街</text>
+
+  <!-- ファイナルカントリー:レールの先。下へ見切れる -->
+  <g transform="translate(720,1450) rotate(-1)" filter="url(#sh)">
+    <rect x="-230" y="-60" width="460" height="140" class="sheet"/>
+    <line x1="-20" y1="-60" x2="-20" y2="80" stroke="#2b2b2b" stroke-width="4"/>
+    <path d="M60 -60C70 -10 90 30 120 80" stroke="#b5a98d" stroke-width="9" stroke-dasharray="3 5" fill="none"/>
+    <text x="-125" y="-28" text-anchor="middle" class="md">ファイナルカントリー</text>
+    <text x="-125" y="-6" text-anchor="middle" class="tiny">TIGERPAN領・砂利道と芝生</text>
+    <text x="150" y="-34" class="tiny">巨大な砂利道</text>
+    <text x="150" y="-16" class="tiny">(レールから約5km)</text>
+  </g>
+
+  <!-- セントヴァンアイス -->
+  <g transform="translate(790,100) rotate(2)" filter="url(#sh)">
+    <rect x="-160" y="-75" width="320" height="150" class="sheet"/>
+    <g transform="translate(-80,-12)"><circle r="22" fill="none" stroke="#6b5a40" stroke-width="7" stroke-dasharray="7 5"/><circle r="8" fill="#6b5a40"/></g>
+    <rect x="-30" y="-40" width="18" height="48" fill="#6b5a40"/><path d="M-21 -44q-12-14 0-26q12-12 0-24" fill="none" stroke="#bbb" stroke-width="5"/>
+    <path d="M30 8q10-40 24-10q8-26 22 0q10-30 22 0" fill="#d9632e"/>
+    <text x="0" y="44" text-anchor="middle" class="md">セントヴァンアイス</text>
+    <text x="0" y="64" text-anchor="middle" class="tiny">火が激しい・定期的に「消灯」</text>
+  </g>
+
+  <!-- マザーブレイン + DELTAエリア -->
+  <g transform="translate(1290,130) rotate(-2)" filter="url(#sh)">
+    <rect x="-220" y="-95" width="440" height="190" class="sheet"/>
+    <rect x="-190" y="-70" width="250" height="60" fill="#3d4a5a"/>
+    <rect x="-190" y="-6" width="250" height="44" fill="#5c4e3a"/>
+    <g stroke="#7fd3ff" stroke-width="2"><line x1="-150" y1="-70" x2="-150" y2="38"/><line x1="-80" y1="-70" x2="-80" y2="38"/><line x1="-10" y1="-70" x2="-10" y2="38"/></g>
+    <text x="-64" y="-34" text-anchor="middle" class="tiny" style="fill:#dfe9f5">地上都市</text>
+    <text x="-64" y="22" text-anchor="middle" class="tiny" style="fill:#efe6cf">地下都市</text>
+    <text x="-64" y="72" text-anchor="middle" class="md">マザーブレイン</text>
+    <line x1="80" y1="-80" x2="80" y2="80" stroke="#8a7552" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M120 10L150 -36L180 10Z" fill="none" stroke="#c03030" stroke-width="4"/>
+    <text x="150" y="54" text-anchor="middle" class="sm" style="font-weight:bold">DELTAエリア</text>
+  </g>
+
+  <!-- コミュニティ41 -->
+  <g transform="translate(2230,960) rotate(2)" filter="url(#sh)">
+    <rect x="-110" y="-50" width="220" height="100" class="sheet"/>
+    <path d="M-80 -10H80M-60 -30V14M-10 -30V14M40 -30V14" stroke="#8a7552" stroke-width="2"/>
+    <text x="0" y="38" text-anchor="middle" class="sm" style="font-weight:bold">コミュニティ41</text>
+  </g>
+
+  <!-- ソルジャングル -->
+  <g transform="translate(1700,770) rotate(-5)" filter="url(#sh)">
+    <rect x="-120" y="-55" width="240" height="110" class="sheet"/>
+    <rect x="-90" y="-38" width="60" height="44" fill="url(#jgym)"/>
+    <rect x="-24" y="-46" width="40" height="52" fill="url(#jgym)"/>
+    <rect x="22" y="-30" width="70" height="36" fill="url(#jgym)"/>
+    <text x="0" y="36" text-anchor="middle" class="sm" style="font-weight:bold">ソルジャングル</text>
+  </g>
+
+  <!-- 大階段:スーパーフラットからクラウディアの浮島へ -->
+  <path d="M800 420L880 320" stroke="#3a2a16" stroke-width="10" stroke-dasharray="3 4" fill="none"/>
+  <text x="640" y="492" class="tiny" style="fill:#2e2e2e;font-weight:bold">大階段(スーパーフラット→クラウディア)</text>
+  <!-- クラウディア:スーパーフラットに隣接 -->
+  <g transform="translate(970,270) rotate(5)" filter="url(#sh)">
+    <rect x="-110" y="-55" width="220" height="110" class="sheet"/>
+    <rect x="-110" y="0" width="220" height="30" fill="#8a7aa8" opacity="0.6"/>
+    <g fill="#7b8f6a"><ellipse cx="-44" cy="-20" rx="24" ry="8"/><ellipse cx="20" cy="-30" rx="20" ry="7"/><ellipse cx="54" cy="-12" rx="14" ry="5"/></g>
+    <g stroke="#9fc3e8" stroke-width="2"><line x1="-44" y1="-12" x2="-44" y2="8"/><line x1="20" y1="-23" x2="20" y2="4"/></g>
+    <text x="0" y="46" text-anchor="middle" class="sm" style="font-weight:bold">クラウディア</text>
+  </g>
+
+  <!-- キャンプフォード -->
+  <g transform="translate(2240,780) rotate(-3)" filter="url(#sh)">
+    <rect x="-130" y="-55" width="260" height="110" class="sheet"/>
+    <g><path d="M-90 10a22 22 0 0 1 44 0z" fill="#e07a5f"/><path d="M-36 10a16 16 0 0 1 32 0z" fill="#81b29a"/><path d="M6 10a26 26 0 0 1 52 0z" fill="#f2cc8f"/><path d="M64 10a12 12 0 0 1 24 0z" fill="#3d405b"/></g>
+    <text x="0" y="40" text-anchor="middle" class="sm" style="font-weight:bold">キャンプフォード</text>
+  </g>
+
+  <!-- アノマリー監獄 -->
+  <g transform="translate(1860,1010) rotate(-3)" filter="url(#sh)">
+    <rect x="-120" y="-50" width="240" height="100" class="sheet"/>
+    <rect x="-96" y="-30" width="192" height="18" fill="#111"/>
+    <rect x="-96" y="-4" width="140" height="18" fill="#111"/>
+    <text x="0" y="40" text-anchor="middle" class="sm" style="font-weight:bold">アノマリー監獄</text>
+  </g>
+
+  <!-- 禁帯 -->
+  <g transform="translate(1440,1150) rotate(3)" filter="url(#sh)">
+    <rect x="-130" y="-55" width="260" height="110" class="sheet"/>
+    <g fill="#b0402c"><rect x="-80" y="-24" width="24" height="20"/><rect x="-40" y="-30" width="28" height="26"/><rect x="4" y="-22" width="22" height="18"/><rect x="40" y="-28" width="26" height="24"/></g>
+    <path d="M-120 14C-40 0 40 26 120 8" stroke="#3a2a16" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+    <text x="0" y="42" text-anchor="middle" class="sm" style="font-weight:bold">禁帯</text>
+  </g>
+
+  <!-- ファベーラ -->
+  <g transform="translate(1180,1250) rotate(-4)" filter="url(#sh)">
+    <rect x="-120" y="-55" width="240" height="110" class="sheet"/>
+    <g fill="#c98f5a"><rect x="-90" y="10" width="20" height="16"/><rect x="-66" y="0" width="20" height="16"/><rect x="-42" y="-10" width="20" height="16"/><rect x="-18" y="-20" width="20" height="16"/><rect x="6" y="-30" width="20" height="16"/><rect x="30" y="-20" width="20" height="16"/><rect x="54" y="-6" width="20" height="16"/></g>
+    <text x="0" y="44" text-anchor="middle" class="sm" style="font-weight:bold">ファベーラ</text>
+  </g>
+
+  <!-- ゲートオブエデン -->
+  <g transform="translate(1110,1420) rotate(2)" filter="url(#sh)">
+    <rect x="-150" y="-55" width="300" height="110" class="sheet" style="fill:#d6d6cf"/>
+    <g fill="#8d8d86"><path d="M-110 10v-24l12-12 12 12v24z"/><path d="M-70 10v-30l14-14 14 14v30z"/><path d="M-26 10v-20l10-10 10 10v20z"/></g>
+    <g transform="translate(70,-18)"><circle r="8" fill="#fff" stroke="#999"/><rect x="-6" y="8" width="12" height="22" fill="#fff" stroke="#999"/><path d="M-6 12l-18-8M6 12l18-8" stroke="#bbb" stroke-width="3"/></g>
+    <text x="0" y="44" text-anchor="middle" class="sm" style="font-weight:bold">ゲートオブエデン</text>
+  </g>
+
+  <!-- レヴィレ -->
+  <g transform="translate(1480,1420) rotate(-3)" filter="url(#sh)">
+    <rect x="-110" y="-55" width="220" height="110" class="sheet"/>
+    <g fill="#6b5a40"><circle cx="-30" cy="-26" r="9"/><rect x="-37" y="-17" width="14" height="22"/><circle cx="-36" cy="-34" r="4"/><circle cx="-24" cy="-34" r="4"/><circle cx="20" cy="-26" r="9"/><rect x="13" y="-17" width="14" height="22"/><path d="M14 -34l4-10 4 10M22 -34l4-10 4 10"/></g>
+    <text x="0" y="40" text-anchor="middle" class="sm" style="font-weight:bold">レヴィレ</text>
+  </g>
+
+  </g>
+
+  <!-- 凡例 -->
+  <g transform="translate(1540,230)">
+    <rect width="380" height="124" fill="#26252e" stroke="#efe6cf" stroke-width="1.5" opacity="0.94"/>
+    <text x="14" y="26" style="font-size:16px;fill:#efe6cf;font-weight:bold">紙=誰かが作図した地域　暗部=未作図</text>
+    <text x="14" y="50" style="font-size:14px;fill:#c9c2b0">配置・距離・向きは仮(作者の確認待ち)</text>
+    <text x="14" y="74" style="font-size:14px;fill:#c9c2b0">地の獄:どこでも地面を掘り続ければ通じる</text>
+    <text x="14" y="90" style="font-size:14px;fill:#c9c2b0">　　　　別ディメンション(この地図の外)</text>
+    <text x="14" y="114" style="font-size:14px;fill:#c9c2b0">霧の町:クラウディアの霧から落ちる別ディメンション</text>
+  </g>
+</svg>

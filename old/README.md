@@ -720,6 +720,7 @@ ANOMATROLは能力の発生を未然に防ごうとしているが、その難�
 - 円形の壁に囲まれ、外は砂漠地帯。中には九龍城塞風の建物が建つ
 - **西門**:[第1話](arc1-secretservice.md#第1話ダックハント)で大量の鴉に襲撃された場所 → [写真](images/gauron-west-gate.jpg)(内側から見たところ)。門の足元あたりにネオン街がある(写真で白く漂って見えるのは霧ではない)。塔などは、ただの建物
 - **西壁**:近くで見たところ → [写真](images/gauron-west-wall-near.jpg)。ここは地面が開けている。鴉に餌をやる老人、黒いローブの通行人。**老人が餌をやっている鳥は、[カラス](INDEX.md#カラス--空腹の怪物)の鴉**
+- **南門**:門の下に、深くて大きな溝がある。カラスがロザリオを投げ捨てた場所 → [arc1](arc1-secretservice.md#カラスの回想--カタリナ)
 - 街の空と路地を、[カラス](INDEX.md#カラス--空腹の怪物)の鴉が数万羽、ずっと徘徊している。ガウロンの"レーダー"
 - 中央部は雑多に繋がった高層ビル群。ビルの間を、ロープウェイ・高架の列車・渡り橋・外廊下がつないでいる。[第3話のイタチ戦](arc1-secretservice.md#第3話蝙蝠と鼬-イタチ事件)の舞台 → 写真 [1](images/itachi-battlefield-1-train-bridge.jpg) / [2](images/itachi-battlefield-2-walkway-dusk.jpg) / [3](images/itachi-battlefield-3-ropeway-canyon.jpg) / [4](images/itachi-battlefield-4-laundry.jpg) / [5](images/itachi-battlefield-5-waterfalls.jpg)
 - 兵士だけで九万人以上

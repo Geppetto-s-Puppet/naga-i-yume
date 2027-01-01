@@ -1,1 +1,18 @@
+# 画像・動画・音声など(権利関係)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.ogg
+*.zip
+*.pdf
+
+# 動画・ゲーム化
 misc/anime/
+misc/GAME.md
